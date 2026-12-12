@@ -1,0 +1,4 @@
+/data/
+/submission*.csv
+/catboost_info/
+/.ipynb_checkpoints/
